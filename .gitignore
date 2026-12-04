@@ -1,0 +1,22 @@
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+credentials*
+secrets*
+
+# Runtime data and temporary files
+data/
+prometheus-data/
+*.log
+*.tar.gz
+*.rpm
+*.tgz
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
