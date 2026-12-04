@@ -1,6 +1,6 @@
 # EC2 Monitoring with Prometheus, Node Exporter and Grafana
 
-A hands-on monitoring lab completed on a fresh Amazon Linux 2023 EC2 instance. This repository documents the actual setup steps, commands, service definitions and validation checks used during the lab.
+A hands-on monitoring lab completed on a fresh Amazon Linux 2023 EC2 instance. This repository documents the actual setup steps, commands, service definitions, validation checks and practice exercises used during the lab.
 
 > This is an independent lab record, not a copy of the instructor's repository.
 
@@ -242,11 +242,14 @@ In Grafana:
 3. Select the Prometheus data source.
 4. Import the dashboard.
 
-## 8. PromQL and troubleshooting
+## 8. Practice exercises
 
-- PromQL examples: [docs/promql.md](docs/promql.md)
-- Troubleshooting steps: [docs/troubleshooting.md](docs/troubleshooting.md)
-- Security guidance: [SECURITY.md](SECURITY.md)
+After installation and dashboard setup, work through the practical labs in order:
+
+- [Practice labs](docs/practice-labs.md) — CPU load test and real-time observation in Grafana.
+- [PromQL examples](docs/promql.md) — CPU, memory, disk, network, uptime and load average.
+- [Troubleshooting](docs/troubleshooting.md) — targets, services, endpoints and data-source checks.
+- [Security guidance](SECURITY.md) — AWS Security Group and credential recommendations.
 
 ## Quick verification
 
@@ -275,6 +278,7 @@ sudo ./scripts/verify-stack.sh
 ├── configs/
 │   └── prometheus.yml
 ├── docs/
+│   ├── practice-labs.md
 │   ├── promql.md
 │   └── troubleshooting.md
 ├── scripts/
